@@ -2,6 +2,7 @@
 
 The idea is to build an API for a food delivery company that captures based on the data obtained from the API endpoint new user registration details, login status, etc., For better clarity, screenshots of the UI wireframes are attached.
 
+Link to Mockup UI Screenshot : https://github.com/OrenRecruit/Backend-Developer/blob/main/20210930102545_Assignment%202%20BED%20(1).png
  
 
 ## HERE'S THE SPEC:
