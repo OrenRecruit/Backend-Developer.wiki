@@ -7,10 +7,10 @@ Link to Mockup UI Screenshot : https://github.com/OrenRecruit/Backend-Developer/
 
 ## HERE'S THE SPEC:
 
-* New users can be created, their information can be edited, and they can be deleted. We should store their name, email address, and street address.
+* New users can be created. We should store their name, email address, and street address.
 * When a user is logged in, they should be able to GET all the possible menu items (these items can be hardcoded into the system).
-* A logged-in user should be able to fill a shopping cart with menu items
-* When an order is placed, you should email the user a receipt. You should integrate with the sandbox of Mailgun.com for this. Note: Every Mailgun account comes with a sandbox email account domain (whatever@sandbox123.mailgun.org) that you can send from by default. So, there's no need to set up any DNS for your domain for this task. Read more here.
+* A logged-in user should be able to fill a shopping cart with menu items (at least one item)
+* When an order is placed, you should email the user a receipt with dummy payment details. You should integrate with the sandbox of Mailgun.com for this. Note: Every Mailgun account comes with a sandbox email account domain (whatever@sandbox123.mailgun.org) that you can send from by default. So, there's no need to set up any DNS for your domain for this task.
 
 ## SUBMISSION GUIDELINES:
 
