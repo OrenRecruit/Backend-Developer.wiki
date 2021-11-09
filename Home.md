@@ -14,7 +14,7 @@ Link to Mockup UI Screenshot : https://github.com/OrenRecruit/Backend-Developer/
 
 ## SUBMISSION GUIDELINES:
 
-* **Upload the code on your Github account **by creating a public repository and respond to this same mail with the details of the link.
+* **Upload the code or screenshot of your code base on your Github account **by creating a public repository and respond to this same mail with the details of the link.
 In case you have any questions related to the assignment or the interview process, do write back to us.
 
 
