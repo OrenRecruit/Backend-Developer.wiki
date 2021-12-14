@@ -1,6 +1,6 @@
 ## The details of the assignment are as follows:
 
-The idea is to build an API for a food delivery company that captures based on the data obtained from the API endpoint new user registration details, login status, etc., For better clarity, screenshots of the UI wireframes are attached.
+The idea is to build an API for a food delivery company that captures based on the data obtained from the API endpoint new user registration details, login status, etc., For better clarity, screenshots of the UI wireframes are attached. Front End/UI is still optional which totally depends on your interest and the time you have
 
 Link to Mockup UI Screenshot : https://github.com/OrenRecruit/Backend-Developer/blob/main/20210930102545_Assignment%202%20BED%20(1).png
  
@@ -14,8 +14,8 @@ Link to Mockup UI Screenshot : https://github.com/OrenRecruit/Backend-Developer/
 
 ## SUBMISSION GUIDELINES:
 
-* **Upload the code or screenshot of your code base on your Github account **by creating a public repository and respond to this same mail with the details of the link.
-In case you have any questions related to the assignment or the interview process, do write back to us.
+* **Upload the code or screenshot of your codebase on your Github account **by creating a public repository and respond to veera@orennow.com with the details of the link.
+In case you have any questions related to the assignment or the interview process, do write back to veera@orennow.com.
 
 
 # ### **Please note don't upload your code or solution in this github page**
